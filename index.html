@@ -31,13 +31,14 @@
     }
 
     :root {
-      --bg-top: #eef4fb;
-      --bg-mid: #f7f9fc;
+      --bg-top: #eaf3fd;
+      --bg-mid: #f6f9fc;
       --surface: #ffffff;
       --ink: #0f172a;
       --muted: #64748b;
       --line: #e2e8f0;
       --blue: #0284c7;
+      --blue-bright: #0ea5e9;
       --blue-dark: #0369a1;
       --navy-bar: #1d4ed8;
     }
@@ -50,7 +51,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       color: var(--ink);
       background: var(--surface);
-      line-height: 1.5;
+      line-height: 1.45;
       overflow-x: hidden;
     }
 
@@ -67,11 +68,11 @@
     .topbar-inner {
       max-width: 1080px;
       margin: 0 auto;
-      padding: 10px 14px;
+      padding: 8px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
     }
 
     .brand {
@@ -81,14 +82,14 @@
       text-decoration: none;
       color: var(--ink);
       font-weight: 800;
-      font-size: 12.5px;
-      letter-spacing: 0.3px;
+      font-size: 12px;
+      letter-spacing: 0.25px;
       min-width: 0;
     }
 
     .brand img {
-      width: 30px;
-      height: 30px;
+      width: 28px;
+      height: 28px;
       flex-shrink: 0;
       border-radius: 50%;
       object-fit: cover;
@@ -110,10 +111,10 @@
       background: var(--navy-bar);
       color: #ffffff;
       text-align: center;
-      font-size: 10px;
+      font-size: 9.5px;
       font-weight: 700;
       letter-spacing: 0.7px;
-      padding: 5px 10px;
+      padding: 4px 8px;
     }
 
     /* Telegram CTA Button with Pulse, Shine & Hover Lift/Scale */
@@ -127,28 +128,27 @@
       text-decoration: none;
       color: #ffffff;
       font-weight: 800;
-      background: linear-gradient(135deg, #0ea5e9, var(--blue));
-      border-radius: 999px;
+      background: linear-gradient(135deg, var(--blue-bright), var(--blue));
       cursor: pointer;
-      animation: tgPulse 2.1s infinite;
-      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+      animation: tgPulse 2s infinite;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
     }
 
     .tg-btn::after {
       content: "";
       position: absolute;
       top: 0;
-      left: -80%;
+      left: -85%;
       width: 55%;
       height: 100%;
       background: linear-gradient(
         115deg,
         transparent,
-        rgba(255, 255, 255, 0.58),
+        rgba(255, 255, 255, 0.62),
         transparent
       );
       transform: skewX(-20deg);
-      animation: tgShine 2.8s infinite;
+      animation: tgShine 2.7s infinite;
     }
 
     .tg-btn:hover {
@@ -162,24 +162,25 @@
     }
 
     .tg-btn--sm {
-      padding: 9px 15px;
-      font-size: 12.5px;
+      padding: 8px 13px;
+      font-size: 12px;
+      border-radius: 999px;
       flex-shrink: 0;
     }
 
-    .tg-btn--lg {
+    .tg-btn--hero {
       width: 100%;
-      max-width: 360px;
-      padding: 16px 24px;
-      font-size: 16.5px;
+      max-width: 370px;
+      padding: 17px 22px;
+      font-size: 17.5px;
       letter-spacing: 0.3px;
-      margin: 18px auto 0;
-      border-radius: 16px;
+      border-radius: 15px;
+      margin: 12px auto 0;
     }
 
     @keyframes tgPulse {
       0%, 100% {
-        box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.48);
+        box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.5);
       }
       50% {
         box-shadow: 0 0 0 11px rgba(14, 165, 233, 0);
@@ -187,69 +188,69 @@
     }
 
     @keyframes tgShine {
-      0% { left: -80%; }
+      0% { left: -85%; }
       55%, 100% { left: 135%; }
     }
 
     /* Hero Section */
     .hero {
-      padding: 28px 16px 36px;
+      padding: 18px 14px 24px;
       text-align: center;
       background: linear-gradient(180deg, var(--bg-top) 0%, #ffffff 100%);
     }
 
     .hero-logo {
-      width: 72px;
-      height: 72px;
+      width: 64px;
+      height: 64px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid #bae6fd;
-      box-shadow: 0 8px 20px rgba(2, 132, 199, 0.14);
-      margin: 0 auto 12px;
+      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.14);
+      margin: 0 auto 8px;
       display: block;
       background: #ffffff;
     }
 
     .hero h1 {
-      font-size: clamp(23px, 6.2vw, 34px);
-      line-height: 1.2;
+      font-size: clamp(22px, 6.2vw, 34px);
+      line-height: 1.16;
       font-weight: 800;
       max-width: 520px;
-      margin: 0 auto 10px;
+      margin: 0 auto 6px;
       color: var(--ink);
     }
 
     .hero p {
-      font-size: 14px;
+      font-size: 13px;
       color: var(--muted);
-      max-width: 440px;
+      max-width: 420px;
       margin: 0 auto;
     }
 
     .book-card {
-      width: 164px;
-      height: 114px;
-      margin: 22px auto 0;
+      width: 148px;
+      height: 96px;
+      margin: 14px auto 0;
       background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 14px;
-      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+      border-radius: 13px;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 10px;
+      gap: 4px;
+      padding: 8px;
     }
 
     .book-card svg {
-      width: 46px;
-      height: 34px;
+      width: 42px;
+      height: 30px;
       color: var(--blue);
     }
 
     .book-card span {
-      font-size: 9px;
+      font-size: 8.5px;
       font-weight: 700;
       letter-spacing: 0.4px;
       color: var(--muted);
@@ -258,7 +259,7 @@
 
     /* Sections */
     .section {
-      padding: 36px 14px;
+      padding: 26px 12px;
     }
 
     .section--alt {
@@ -274,17 +275,17 @@
 
     .section-head {
       text-align: center;
-      margin-bottom: 22px;
+      margin-bottom: 16px;
     }
 
     .section-head h2 {
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 800;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .section-head p {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--muted);
       max-width: 520px;
       margin: 0 auto;
@@ -294,46 +295,46 @@
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
+      gap: 10px;
     }
 
     .feature-card {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 12px;
-      padding: 16px 14px;
+      padding: 14px 13px;
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .feature-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
     }
 
     .icon-box {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
       background: #e0f2fe;
       color: var(--blue);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .feature-card h3 {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
     }
 
     .feature-card p {
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--muted);
-      line-height: 1.45;
+      line-height: 1.4;
     }
 
     /* Trust Badges Grid */
@@ -342,14 +343,14 @@
       margin: 0 auto;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
+      gap: 8px;
     }
 
     .trust-pill {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 10px;
-      padding: 14px 8px;
+      padding: 12px 6px;
       text-align: center;
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
@@ -360,14 +361,14 @@
     }
 
     .trust-pill .badge-ico {
-      font-size: 16px;
+      font-size: 15px;
       color: var(--blue);
       display: block;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
     }
 
     .trust-pill span {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 600;
       color: #334155;
       display: block;
@@ -375,15 +376,15 @@
 
     /* Footer */
     footer {
-      padding: 20px 14px 28px;
+      padding: 16px 12px 24px;
       text-align: center;
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--muted);
       background: var(--surface);
     }
 
     footer .credit {
-      margin-top: 6px;
+      margin-top: 5px;
       color: #94a3b8;
     }
 
@@ -393,10 +394,31 @@
       }
     }
 
-    @media (max-width: 420px) {
-      .tg-btn--lg {
-        padding: 15px 18px;
-        font-size: 15.5px;
+    @media (max-width: 480px) {
+      .hero {
+        padding: 14px 12px 20px;
+      }
+
+      .hero-logo {
+        width: 58px;
+        height: 58px;
+        margin-bottom: 6px;
+      }
+
+      .hero h1 {
+        font-size: 22px;
+      }
+
+      .tg-btn--hero {
+        padding: 17px 18px;
+        font-size: 17px;
+        margin-top: 10px;
+      }
+
+      .book-card {
+        width: 136px;
+        height: 84px;
+        margin-top: 12px;
       }
     }
   </style>
@@ -429,9 +451,9 @@
       href="https://t.me/+5MidHxz3c-I2YmFl"
       target="_blank"
       rel="noopener noreferrer"
-      class="tg-btn tg-btn--lg"
+      class="tg-btn tg-btn--hero"
     >
-      ✈ Join Telegram Now
+      ✈ JOIN TELEGRAM NOW
     </a>
 
     <div class="book-card" aria-label="Book Writing Preview">
